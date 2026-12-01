@@ -13,6 +13,7 @@ TCEFORM.tt_content.date.disabled = 1
 TCEFORM.tt_content.imagewidth.disabled = 1
 TCEFORM.tt_content.imageheight.disabled = 1
 TCEFORM.tt_content.imageborder.disabled = 1
+TCEFORM.tt_content.linkToTop.disabled = 1
 
 
 [backend.user.isAdmin]
