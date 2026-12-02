@@ -6,7 +6,7 @@
 $EM_CONF[$_EXTKEY] = array (
     'title'            => 'T3UP - Basic Installation',
     'description'      => 'T3UP - Distribution',
-    'version'          => '14.0.11',
+    'version'          => '14.0.12',
     'state'            => 'stable',
     'category'         => 'templates',
     'author'           => 'Michael Lang',
