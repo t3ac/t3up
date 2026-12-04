@@ -40,7 +40,7 @@
 		          </f:then>  
 		          <f:else>
 		            <div id="c{data.uid}" class="frame-{data.CType} 
-		            {f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} 
+		            {f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} {f:if(condition: data.objectfit, then: 'fitinview')} 
 		            {f:if(condition: data.layout, then: 'frame-layout-{data.layout}')} 
 		            {f:if(condition: data.space_before_class, then: 'mt-{data.space_before_class}')} 
 		            {f:if(condition: data.space_after_class, then: 'mb-{data.space_after_class}')} 
