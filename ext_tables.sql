@@ -29,6 +29,7 @@ CREATE TABLE tt_content (
     container tinyint(1) DEFAULT '0' NOT NULL,
     objectfit tinyint(1) DEFAULT '0' NOT NULL, 
     bgimage  tinyint(1),
+    bgvideo  tinyint(1),    
     bgcolor varchar(255),
     txtcolor varchar(255)
 );
