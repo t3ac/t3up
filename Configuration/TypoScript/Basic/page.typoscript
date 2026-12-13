@@ -1,13 +1,20 @@
+
+@import 'page.socialmedia.typoscript'
+
+lib.socialmediabottom < lib.socialmedia
+lib.socialmediabottom.10.wrap = <ul class="socialbottom w-auto social"  role="menu">|</ul>  
+
+
 lib.social                          = COA
 lib.social.10 < lib.socialmedia
-lib.social.10.if.value              = {t3upSocialmedia.pos}
+lib.social.10.if.value              = {$t3upSocialmedia.pos}
 lib.social.10.if.equals             = right
-lib.social.10.wrap                  = <div class="socialsideright">|</div>    
+lib.social.10.wrap                  = <ul class="socialsideright social" role="menu">|</ul>    
 
 lib.social.20 < lib.socialmedia
 lib.social.20.if.value              = {$t3upSocialmedia.pos}
 lib.social.20.if.equals             = left
-lib.social.20.wrap                  = <div class="socialsideleft">|</div>    
+lib.social.20.wrap                  = <ul class="socialsideleft social" role="menu">|</ul>    
 
 // ****************************************** 
 
@@ -75,10 +82,12 @@ lib.topElementWrap.insertData       = 1
 lib.t3upHeaderimageBottom           = TEXT
 lib.t3upHeaderimageBottom.value     = {$t3upHeaderimage.bottom}
 
+lib.videocontrol                    = TEXT
+lib.videocontrol.value              = {$t3upComponents.videocontrolling}
 
-lib.xtraclass                      = TEXT
-lib.xtraclass.data                 = uid 
-lib.xtraclass.insertData           = 1
+lib.xtraclass                       = TEXT
+lib.xtraclass.data                  = uid 
+lib.xtraclass.insertData            = 1
 
 ####################################################################
 page = PAGE
@@ -88,9 +97,10 @@ page {
     10 = PAGEVIEW
     10 {
         paths {
-            100 = EXT:t3up/Resources/Private/Templates/
+            100                      = EXT:t3up/Resources/Private/Templates/
+            101                      = {$t3upFiles.Html.fluidtemplates}
        }
-
+       
         variables {
 	        breadcrumb              < lib.breadcrumb
 	        breadcrumbstyle         < lib.breadcrumbstyle
@@ -119,6 +129,7 @@ page {
 	        topElementWrap          < lib.topElementWrap
 	        
 	        xtraclass               < lib.xtraclass     
+
 	    }
 	    
     }
