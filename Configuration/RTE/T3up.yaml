@@ -48,14 +48,7 @@ editor:
             - text-left
             - text-center
             - text-right
-            - text-justify
-
-        extraPlugins:
-            - justify
-            - textselection
-            - showblocks
-            - loremipsum
-            - nbsp       
+            - text-justify 
         
         removePlugins:
             - image
