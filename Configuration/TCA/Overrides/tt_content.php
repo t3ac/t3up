@@ -156,30 +156,27 @@ $padding = array(
             'renderType' => 'selectSingle',
             'items'      => [
                 ['label' => $ll . ':0',    'value' => '0'],
-                ['label' => $ll . ':250',  'value' => '250'],                
-                ['label' => $ll . ':500',  'value' => '500'],
-                ['label' => $ll . ':750',  'value' => '750'],                
-                ['label' => $ll . ':1000', 'value' => '1000'],
-                ['label' => $ll . ':1250', 'value' => '1250'],                
-                ['label' => $ll . ':1500', 'value' => '1500'],
-                ['label' => $ll . ':1750', 'value' => '1750'],
-                ['label' => $ll . ':2000', 'value' => '2000'],
-                ['label' => $ll . ':2250', 'value' => '2250'],                
-                ['label' => $ll . ':2500', 'value' => '2500'],
-                ['label' => $ll . ':2750', 'value' => '2750'],                
-                ['label' => $ll . ':3000', 'value' => '3000'],
-                ['label' => $ll . ':4000', 'value' => '4000'],
-                ['label' => $ll . ':5000', 'value' => '5000'],                
-                ['label' => $ll . ':6000', 'value' => '6000'],
-                ['label' => $ll . ':7000', 'value' => '7000'],
-                ['label' => $ll . ':8000', 'value' => '8000'],
-                ['label' => $ll . ':9000', 'value' => '9000'],                
-                ['label' => $ll . ':10000', 'value' => '10000'],
-                ['label' => $ll . ':11000', 'value' => '11000'],                
-                ['label' => $ll . ':12000', 'value' => '12000'],                
-                ['label' => $ll . ':13000', 'value' => '13000'],
-                ['label' => $ll . ':14000', 'value' => '14000'],                
-                ['label' => $ll . ':15000', 'value' => '15000'],                 
+                ['label' => $ll . ':25',  'value' => '250'],
+                ['label' => $ll . ':50',  'value' => '500'],
+                ['label' => $ll . ':75',  'value' => '750'],
+                ['label' => $ll . ':100', 'value' => '1000'],
+                ['label' => $ll . ':125', 'value' => '1250'],
+                ['label' => $ll . ':150', 'value' => '1500'],
+                ['label' => $ll . ':175', 'value' => '1750'],
+                ['label' => $ll . ':200', 'value' => '2000'],
+                ['label' => $ll . ':300', 'value' => '3000'],
+                ['label' => $ll . ':400', 'value' => '4000'],
+                ['label' => $ll . ':500', 'value' => '5000'],
+                ['label' => $ll . ':600', 'value' => '6000'],
+                ['label' => $ll . ':700', 'value' => '7000'],
+                ['label' => $ll . ':800', 'value' => '8000'],
+                ['label' => $ll . ':900', 'value' => '9000'],
+                ['label' => $ll . ':1000', 'value' => '10000'],
+                ['label' => $ll . ':1100', 'value' => '11000'],
+                ['label' => $ll . ':1200', 'value' => '12000'],
+                ['label' => $ll . ':1300', 'value' => '13000'],
+                ['label' => $ll . ':1400', 'value' => '14000'],
+                ['label' => $ll . ':1500', 'value' => '15000'],
             ],
             'default'    => '1000',
         ],
@@ -226,30 +223,27 @@ $padding = array(
             'renderType' => 'selectSingle',
             'items'      => [
                 ['label' => $ll . ':0',    'value' => '0'],
-                ['label' => $ll . ':250',  'value' => '250'],
-                ['label' => $ll . ':500',  'value' => '500'],
-                ['label' => $ll . ':750',  'value' => '750'],
-                ['label' => $ll . ':1000', 'value' => '1000'],
-                ['label' => $ll . ':1250', 'value' => '1250'],
-                ['label' => $ll . ':1500', 'value' => '1500'],
-                ['label' => $ll . ':1750', 'value' => '1750'],
-                ['label' => $ll . ':2000', 'value' => '2000'],
-                ['label' => $ll . ':2250', 'value' => '2250'],
-                ['label' => $ll . ':2500', 'value' => '2500'],
-                ['label' => $ll . ':2750', 'value' => '2750'],
-                ['label' => $ll . ':3000', 'value' => '3000'],
-                ['label' => $ll . ':4000', 'value' => '4000'],
-                ['label' => $ll . ':5000', 'value' => '5000'],
-                ['label' => $ll . ':6000', 'value' => '6000'],
-                ['label' => $ll . ':7000', 'value' => '7000'],
-                ['label' => $ll . ':8000', 'value' => '8000'],
-                ['label' => $ll . ':9000', 'value' => '9000'],
-                ['label' => $ll . ':10000', 'value' => '10000'],
-                ['label' => $ll . ':11000', 'value' => '11000'],
-                ['label' => $ll . ':12000', 'value' => '12000'],
-                ['label' => $ll . ':13000', 'value' => '13000'],
-                ['label' => $ll . ':14000', 'value' => '14000'],
-                ['label' => $ll . ':15000', 'value' => '15000'],    
+                ['label' => $ll . ':25',  'value' => '250'],
+                ['label' => $ll . ':50',  'value' => '500'],
+                ['label' => $ll . ':75',  'value' => '750'],
+                ['label' => $ll . ':100', 'value' => '1000'],
+                ['label' => $ll . ':125', 'value' => '1250'],
+                ['label' => $ll . ':150', 'value' => '1500'],
+                ['label' => $ll . ':175', 'value' => '1750'],
+                ['label' => $ll . ':200', 'value' => '2000'],
+                ['label' => $ll . ':300', 'value' => '3000'],
+                ['label' => $ll . ':400', 'value' => '4000'],
+                ['label' => $ll . ':500', 'value' => '5000'],
+                ['label' => $ll . ':600', 'value' => '6000'],
+                ['label' => $ll . ':700', 'value' => '7000'],
+                ['label' => $ll . ':800', 'value' => '8000'],
+                ['label' => $ll . ':900', 'value' => '9000'],
+                ['label' => $ll . ':1000', 'value' => '10000'],
+                ['label' => $ll . ':1100', 'value' => '11000'],
+                ['label' => $ll . ':1200', 'value' => '12000'],
+                ['label' => $ll . ':1300', 'value' => '13000'],
+                ['label' => $ll . ':1400', 'value' => '14000'],
+                ['label' => $ll . ':1500', 'value' => '15000'],
             ],
             'default'    => '1000',
         ],
@@ -314,13 +308,39 @@ $container = [
     ],
     'objectfit' => [
         'exclude' => true,
-        'displayCond' => 'FIELD:container:>:0',
+        'displayCond' => 'USER:T3ac\\T3up\\UserConditions\\DisplayCond->isOnePagerLayout',
         'label' => $ll . ':objectfit',
         'config' => [
             'type' => 'check',
             'default' => 0
         ],
     ],
+    'bgimage' => [
+        'displayCond' => 'FIELD:objectfit:>:0',
+        'label' => $ll . ':bgimage',
+        'config' => [
+            'type' => 'file',
+            'maxitems' => 1,
+            'allowed' => 'jpg,jpeg,png,webp',
+        ],
+    ],    
+    'bgvideo' => [
+        'displayCond' => 'FIELD:objectfit:>:0',
+        'label' => $ll . ':bgvideo',
+        'config' => [
+            'type' => 'file',
+            'maxitems' => 1,
+            'allowed' => 'mp4',
+        ],
+    ],  
+    'nextcontent' => [
+        'displayCond' => 'FIELD:objectfit:>:0',
+        'label' => $ll . ':nextcontent',
+        'config' => [
+            'type' => 'link',
+            'allowedTypes' => ['page'],
+        ],
+    ],  
     'bgcolor' => [
         'exclude' => true,
         'displayCond' => 'FIELD:container:>:0',
@@ -363,20 +383,20 @@ $container = [
             'renderType' => 'selectSingle',
             'items' => [
                 ['label' => $ll . ':none',     'value' =>  ''],
-                ['label' => $ll . ':white',    'value' =>  'white'],
-                ['label' => $ll . ':lightgrey', 'value' =>  'lightgrey'],
-                ['label' => $ll . ':grey', 'value' =>  'grey'],
-                ['label' => $ll . ':darkergrey', 'value' =>  'darkergrey'],
-                ['label' => $ll . ':darkgrey', 'value' =>  'darkgrey'],
-                ['label' => $ll . ':black', 'value' =>  'black'],
-                ['label' => $ll . ':orange', 'value' =>  'orange'],
-                ['label' => $ll . ':blue', 'value' =>  'blue'],
-                ['label' => $ll . ':darkblue', 'value' =>  'darkblue'],                
-                ['label' => $ll . ':red', 'value' =>  'red'],
-                ['label' => $ll . ':green', 'value' =>  'green'],
-                ['label' => $ll . ':violett', 'value' =>  'violett'],
-                ['label' => $ll . ':turquoise', 'value' =>  'turquoise'],
-                ['label' => $ll . ':yellow', 'value' =>  'yellow'],               
+                ['label' => $ll . ':white',    'value' =>  'text-white'],
+                ['label' => $ll . ':lightgrey', 'value' =>  'text-lightgrey'],
+                ['label' => $ll . ':grey', 'value' =>  'text-grey'],
+                ['label' => $ll . ':darkergrey', 'value' =>  'text-darkergrey'],
+                ['label' => $ll . ':darkgrey', 'value' =>  'text-darkgrey'],
+                ['label' => $ll . ':black', 'value' =>  'text-black'],
+                ['label' => $ll . ':orange', 'value' =>  'text-orange'],
+                ['label' => $ll . ':blue', 'value' =>  'text-blue'],
+                ['label' => $ll . ':darkblue', 'value' =>  'text-darkblue'],                
+                ['label' => $ll . ':red', 'value' =>  'text-red'],
+                ['label' => $ll . ':green', 'value' =>  'text-green'],
+                ['label' => $ll . ':violett', 'value' =>  'text-violett'],
+                ['label' => $ll . ':turquoise', 'value' =>  'text-turquoise'],
+                ['label' => $ll . ':yellow', 'value' =>  'text-yellow'],               
             ],
          'default'    => '',
         ],
@@ -451,10 +471,30 @@ $GLOBALS['TCA']['tt_content']['palettes']['onepager_fields'] = [
         container,
         objectfit,
          --linebreak--,
+        nextcontent,
+         --linebreak--,
          bgcolor,txtcolor,
     ',
     'isHiddenPalette' => false,
 ];
+
+
+$GLOBALS['TCA']['tt_content']['palettes']['bg_image'] = [
+    'showitem' => '
+         --linebreak--,
+        bgimage,
+    ',
+    'isHiddenPalette' => false,
+];
+
+$GLOBALS['TCA']['tt_content']['palettes']['bg_video'] = [
+    'showitem' => '
+         --linebreak--,
+        bgvideo,
+    ',
+    'isHiddenPalette' => false,
+];
+
 
 // ********************************************************************************************
 
@@ -464,17 +504,22 @@ $GLOBALS['TCA']['tt_content']['palettes']['onepager_fields'] = [
     'tt_content','--palette--;' . $ll . ':padding_class;innerpadding_fields','textmedia','before:sectionIndex');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
-    'tt_content','--palette--;' . $ll . ':padding_class;newpadding_fields','textmedia,buttons,menu_pages,powermail_pi1','before:sectionIndex');
+    'tt_content','--palette--;' . $ll . ':padding_class;newpadding_fields','textmedia,buttons,menu_pages,powermail_pi1,osm_pi1','before:sectionIndex');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
     'tt_content','--palette--;' . $ll . ':animation_class;animation_fields','textmedia,t3up_hero,headerbutton,imagebutton,symbolbutton,youtubevideo_pi1,uploads','before:sectionIndex');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
-    'tt_content','--palette--;' . $ll . ':container_class;onepager_fields','textmedia,text,header,table,1cols,2cols,3cols,4cols,buttons,accordion,news_newsliststicky,news_newsdetail','before:sectionIndex');
+    'tt_content','--palette--;' . $ll . ':container_class;onepager_fields','textmedia,1cols,2cols,3cols,4cols,buttons,accordion,tabs,videocontainer,news_newsliststicky,news_newsdetail','before:sectionIndex');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
-    'tt_content','--palette--;' . $ll . ':individual_class;individual_fields','textmedia,text,header,table,1cols,2cols,3cols,4cols,buttons,accordion,news_newsliststicky,news_newsdetail,1cols,2cols,3cols,4cols,uploads','after:frame_class');
+    'tt_content','--palette--;' . $ll . ':individual_class;individual_fields','textmedia,1cols,2cols,3cols,4cols,buttons,accordion,tabs,videocontainer,news_newsliststicky,news_newsdetail,uploads,osm_pi1','after:frame_class');
 
+\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
+    'tt_content','--palette--;' . $ll . ':image_class;bg_image','1cols','after:objectfit');
+
+\TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
+    'tt_content','--palette--;' . $ll . ':videoclass;bg_video','videocontainer','after:objectfit');
 
 
 // ************** Lightbox *******************************************************************
