@@ -603,7 +603,11 @@ settings:
     category: T3up-Components.misc
     type: string
     default: 'EXT:t3up/Resources/Public/Design/favicon.ico'
-   
+  t3upComponents.videocontrolling:
+    category: T3up-Components.misc
+    type: string
+    default: 'autoplay muted playsinline'
+    
 # Configuration ------------------------
   t3upConfig.headerComment:
     category: T3up-Config
@@ -664,18 +668,10 @@ settings:
     type: string
     default: 'EXT:t3up/Resources/Private/Templates/ContentElement/templateRootPaths/'  
     
-  t3upFiles.Html.fluidtemplates.layoutRootPaths:     
+  t3upFiles.Html.fluidtemplates:     
     category: T3up-Files.Html
     type: string
-    default: 'EXT:t3up/Resources/Private/Templates/Fluidtemplates/Layouts/'    
-  t3upFiles.Html.fluidtemplates.partialRootPaths:     
-    category: T3up-Files.Html
-    type: string
-    default: 'EXT:t3up/Resources/Private/Templates/Fluidtemplates/Partials/'  
-  t3upFiles.Html.fluidtemplates.templateRootPaths:     
-    category: T3up-Files.Html
-    type: string
-    default: 'EXT:t3up/Resources/Private/Templates/Fluidtemplates/templateRootPaths/' 
+    default: ''     
   t3upFiles.Html.Felogin:     
     category: T3up-Files.Html
     type: string
@@ -1162,12 +1158,12 @@ settings:
   t3upSocialmedia.pos:
     category: T3up-Socialmedia
     default: '0'
-    type: int
+    type: string
     enum:
-      0: 'none'
-      1: 'bottom'
-      2: 'right'
-      3: 'left' 
+      none: 'none'
+      bottom: 'bottom'
+      right: 'right'
+      left: 'left' 
   t3upSocialmedia.facebook:
     category: T3up-Socialmedia
     type: string
@@ -1247,7 +1243,11 @@ settings:
     category: T3up-Socialmedia
     type: int
     default:  '1'   
-    
+  t3upSocialmedia.socialSymbolvPos:
+    category: T3up-Socialmedia
+    type: string
+    default: '20vh'   
+ 
  # Totop --------------------------- 
   t3upTotop.totop:
     category: T3up-Totop
@@ -1268,7 +1268,7 @@ settings:
   t3upTotop.totopPosBottom:
     category: T3up-Totop
     type: string
-    default:  '$v1'     
+    default:  '1rem'     
   t3upTotop.totopPosRight:
     category: T3up-Totop
     type: string
