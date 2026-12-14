@@ -20,7 +20,7 @@ lib.header.mobillogo.if.isTrue               = {$t3upHeader.mobilLogo}
 lib.header.mobillogo.20                      =< lib.header.mainlogo.10.10
 lib.header.mobillogo.20 {
     file                                     = {$t3upHeader.mobilLogo}
-    imageLinkWrap.typolink.ATagParams        = class="mobillogo" alt="link to homepage"
+    imageLinkWrap.typolink.ATagParams        = class="{$t3upHeader.mobilLogoWrap}" alt="link to homepage"
 }
 
 #### logo #############################
