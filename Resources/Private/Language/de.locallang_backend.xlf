@@ -18,7 +18,10 @@
            <source>Extended padding classes</source>
         </trans-unit>                     
               
-        
+         <trans-unit id="nextcontent">
+           <source>Link zum nächsten Inhaltselement</source>
+        </trans-unit> 
+                  
         
 
         /* -- PAGE ------------------------- */           
