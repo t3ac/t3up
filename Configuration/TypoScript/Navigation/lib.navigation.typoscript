@@ -16,7 +16,7 @@ page.10.dataProcessing {
     20 {
       as              = SubMenu
       levels          = 5
-      entryLevel      = {$t3upNavigation.subnavigation}
+      entryLevel      = {$t3upNavigation.subnavLevel}
       expandAll       = 1
     }
     
