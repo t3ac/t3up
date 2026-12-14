@@ -1,5 +1,4 @@
 // COMPONENTS
-// $p :                                 (#{$p});
 
 $v1 :                                calc(#{$base1} *  #{$p});
 $v2 :                                calc(#{$base2} *  #{$p});
@@ -185,6 +184,11 @@ $totopBgColor :                     (#{$totopBgColor});
 $totopPosBottom :                   (#{$totopPosBottom});
 $totopPosRight :                    (#{$totopPosRight});
 $totopLinkHoverColor :              (#{$totopLinkHoverColor});
+
+// Socialmedia
+$socialSymbolBorderThickness :      (#{$socialSymbolBorderThickness});
+$socialSymbolFontSize :             (#{$socialSymbolFontSize});
+$socialSymbolvPos :                 (#{$socialSymbolvPos});
 
 
 // Arrows
