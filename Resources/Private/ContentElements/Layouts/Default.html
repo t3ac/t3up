@@ -1,18 +1,38 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
 <f:spaceless>
+
     <f:if condition="{data.frame_class} != none">
         <f:then>
             <f:if condition="{data.container}">
                 <f:then>
-		            <div id="c{data.uid}" class="opg frame-{data.CType} {f:if(condition: data.objectfit, then: 'fitinview')} 
-		            {f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} 
-		            {f:if(condition: data.layout, then: 'frame-layout-{data.layout}')} 
-		            {f:if(condition: data.space_before_class, then: 'mt-{data.space_before_class}')} 
-		            {f:if(condition: data.space_after_class, then: 'mb-{data.space_after_class}')} 
-		            {f:if(condition: data.individual_class, then: '{data.individual_class}')} 
-		            {f:if(condition: data.animate, then: 'aos-init')}"   
-		            style="<f:if condition="{data.bgimage}">background-image: url(<f:uri.image image='{files.0}' />);</f:if> <f:if condition="{data.bgcolor}">background-color: {data.bgcolor};</f:if>">	                
-		                <div class="container {f:if(condition: data.txtcolor, then: '{data.txtcolor}')} {f:if(condition: data.padding_before_class, then: 'pt-{data.padding_before_class}')} {f:if(condition: data.padding_after_class, then: 'pb-{data.padding_after_class}')} {f:if(condition: data.padding_side_class, then: '{data.padding_side_class}')} {f:if(condition: data.individual_class, then: '{data.individual_class}')}">
+		            <div id="c{data.uid}" class="opg frame-{data.CType} 
+		            								{f:if(condition: data.objectfit, then: 'fitinview')} 
+		            								{f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} 
+		           								{f:if(condition: data.layout, then: 'frame-layout-{data.layout}')} 
+		            								{f:if(condition: data.space_before_class, then: 'mt-{data.space_before_class}')} 
+		            								{f:if(condition: data.space_after_class, then: 'mb-{data.space_after_class}')} 
+		            								{f:if(condition: data.individual_class, then: '{data.individual_class}')}"
+		            								style="
+			            								{f:if(condition: data.bgcolor, then: 'background-color: {data.bgcolor};')};
+													<f:if condition="{backgroundFiles.0}">
+													    <f:if condition="{backgroundFiles.0.extension} != 'mp4'">
+													        background-image: url('{f:uri.image(image: backgroundFiles.0)}');
+													    </f:if>
+													</f:if>            								
+		            								">
+		            								
+	
+		                	<div class="container 	{f:if(condition: data.txtcolor, then: '{data.txtcolor}')} 
+		                							{f:if(condition: data.padding_before_class, then: 'pt-{data.padding_before_class}')} 
+		                							{f:if(condition: data.padding_after_class, then: 'pb-{data.padding_after_class}')} 
+		                							{f:if(condition: data.padding_side_class, then: '{data.padding_side_class}')} 
+		                							{f:if(condition: data.individual_class, then: '{data.individual_class}')}
+		            								{f:if(condition: data.animate, then: 'aos-init')}"   
+		            								{f:if(condition: data.animate, then: 'data-aos="{data.animate}"')} 
+		            								{f:if(condition: data.animate, then: 'data-aos-duration="{data.animate_duration}"')}
+		            								{f:if(condition: data.animate, then: 'data-aos-easing="{data.animate_easing}"')} 
+		            								{f:if(condition: data.animate, then: 'data-aos-delay="{data.animate_delay}"')}
+		                							>
 
 			                <f:if condition="{data._LOCALIZED_UID}">
 			                    <a id="c{data._LOCALIZED_UID}"></a>
@@ -35,20 +55,42 @@
 			                <f:render section="After" optional="true">
 			                    <f:render partial="DropIn/After/All" arguments="{_all}" />
 			                </f:render>
-			            </div>    
-		            </div>
+			            </div>   
+			            
+			            
+						<f:if condition="{backgroundFiles.0}">
+						    <f:variable name="bgFile" value="{backgroundFiles.0}" />
+						
+						    <f:if condition="{bgFile.extension} == 'mp4'">
+						        <video class="backgroundVideo" {f:cObject(typoscriptObjectPath: 'lib.videocontrol')} >
+						            <source src="{bgFile.publicUrl}" type="video/mp4">
+						        </video>
+						    </f:if>
+						</f:if>
+				        <f:if condition="{data.nextcontent}">
+							    <div class="w-100 z-1 position-absolute text-center nextContent aos-init" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-delay="1000" ><f:link.typolink parameter="{data.nextcontent}" class="symbol smooth">
+							        <f:translate key="LLL:EXT:t3up/Resources/Private/Language/locallang_frontend.xlf:nextcontent" />
+							    </f:link.typolink></div>
+						</f:if>
+						
+						
+		          	</div>
 		          </f:then>  
 		          <f:else>
 		            <div id="c{data.uid}" class="frame-{data.CType} 
-		            {f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} {f:if(condition: data.objectfit, then: 'fitinview')} 
-		            {f:if(condition: data.layout, then: 'frame-layout-{data.layout}')} 
-		            {f:if(condition: data.space_before_class, then: 'mt-{data.space_before_class}')} 
-		            {f:if(condition: data.space_after_class, then: 'mb-{data.space_after_class}')} 
-		            {f:if(condition: data.padding_before_class, then: 'pt-{data.padding_before_class}')} 
-		            {f:if(condition: data.padding_after_class, then: 'pb-{data.padding_after_class}')} 
-		            {f:if(condition: data.individual_class, then: '{data.individual_class}')} 
-		            {f:if(condition: data.sectionIndex, then: ' sectionIndex')} {f:if(condition: data.animate, then: 'aos-init')}"
-		            {f:if(condition: data.animate, then: 'data-aos="{data.animate}"')} {f:if(condition: data.animate, then: 'data-aos-duration="{data.animate_duration}"')} {f:if(condition: data.animate, then: 'data-aos-duration="{data.animate_easing}"')} {f:if(condition: data.animate, then: 'data-aos-delay="{data.animate_delay}"')}>
+		            								{f:if(condition: data.frame_class, then: 'frame-{data.frame_class}')} 
+		            								{f:if(condition: data.layout, then: 'frame-layout-{data.layout}')} 
+		            								{f:if(condition: data.space_before_class, then: 'mt-{data.space_before_class}')} 
+		            								{f:if(condition: data.space_after_class, then: 'mb-{data.space_after_class}')} 
+		            								{f:if(condition: data.padding_before_class, then: 'pt-{data.padding_before_class}')} 
+		           								{f:if(condition: data.padding_after_class, then: 'pb-{data.padding_after_class}')} 
+		            								{f:if(condition: data.individual_class, then: '{data.individual_class}')} 
+		            								{f:if(condition: data.sectionIndex, then: ' sectionIndex')} 
+		            								{f:if(condition: data.animate, then: 'aos-init')}"
+		            								{f:if(condition: data.animate, then: 'data-aos="{data.animate}"')} 
+		            								{f:if(condition: data.animate, then: 'data-aos-duration="{data.animate_duration}"')}
+		            								{f:if(condition: data.animate, then: 'data-aos-easing="{data.animate_easing}"')} 
+		            								{f:if(condition: data.animate, then: 'data-aos-delay="{data.animate_delay}"')}>
 		                               
 		                <f:if condition="{data._LOCALIZED_UID}">
 		                    <a id="c{data._LOCALIZED_UID}"></a>
