@@ -10,6 +10,22 @@ body {
     .overlay.violett                                    {background-color: $violett;}      
     .overlay.grey                                       {background-color: $grey;}      
     a                                                   {text-decoration: none;}    
+	
+	.text-red *                                         {color: $red !important;}    
+	.text-blue *                                        {color: $blue !important;}
+	.text-darkblue *                                    {color: $darkblue !important;}	      
+	.text-green *                                       {color: $green !important;}   
+	.text-orange *                                      {color: $orange !important;}         
+	.text-turquoise *                                   {color: $turquoise !important;}    
+	.text-violett *                                     {color: $violett !important;}  
+	.text-lightgrey *                                   {color: $lightgrey !important;}  	    
+	.text-grey *                                        {color: $grey !important;}  
+	.text-darkgrey *                                    {color: $darkgrey !important;}
+	.text-darkergrey *                                  {color: $darkergrey !important;}
+	.text-white *                                       {color: white !important;}  
+	.text-black *                                       {color: black !important;}  
+	.text-yellow *                                      {color: $yellow !important;}  
+
 }
 
 main{                                                   
@@ -24,8 +40,7 @@ main{
     ul.prevnext a                                       {color: $linkColor; line-height: 100%; text-decoration: none;}
 
     hr                                                  {height: 2px !important; background-color: $basicColor; opacity: .25; margin: $v3 0}
-/* frame white */
-    
+
     .frame-white{                                       background-color: $white; transition: all ease 0.3s; padding: $v3;
         p:last-of-type                                  {margin-bottom: 0; }                                                 
     }     
@@ -38,23 +53,37 @@ main{
         p:last-of-type                                  {margin-bottom: 0; }  
     } 
     
+	video.backgroundVideo {	    
+			/*height: stretch;*/
+			
+			   width: 100vw;
+			   height: 100vh;
+			   object-fit: cover;
+			   left: 0;
+			   right: 0;
+			   top: 0;
+			   bottom: 0;
+			   z-index: -1;
+			
+		}
+	
 }
 
 /* Allgemeines Pagination */
 .f3-widget-paginator{                                   display: flex; padding-left: 0; list-style: none; margin-bottom: $v2;
-    li                                                    {border: 1px solid rgba(0,0,0,.1); background: rgba(255,255,255,.1); transition: all ease 0.3s; margin-left: $v1; }
-    li > *                                                {padding: $v1 $v2; display: inline-block; font-weight: $bold; }
+    li                                                  {border: 1px solid rgba(0,0,0,.1); background: rgba(255,255,255,.1); transition: all ease 0.3s; margin-left: $v1; }
+    li > *                                              {padding: $v1 $v2; display: inline-block; font-weight: $bold; }
     li:hover                                            {background: rgba(255,255,255,.5); @include shadow; border: 1px solid rgba(0,0,0,.33);}    
-    li.current                                            {background: rgba(255,255,255,1); border: 1px solid rgba(0,0,0,.33);}    
+    li.current                                          {background: rgba(255,255,255,1); border: 1px solid rgba(0,0,0,.33);}    
     li:first-of-type                                    {margin-left: 0;} 
 }
 
 /* FE Login */  
-.frame-felogin_login fieldset{                           padding: $v3; border: 1px solid $lightgrey; margin-bottom: $v3; background-color: (#{$lightgrey} + 33);
-    > div                                              {display: block;}
+.frame-felogin_login fieldset{                          padding: $v3; border: 1px solid $lightgrey; margin-bottom: $v3; background-color: (#{$lightgrey} + 33);
+    > div                                               {display: block;}
     > div label,
-    > div input                                           {width: 10rem; margin-bottom: $v3;}
-    > input                                               {margin-left:10rem; width: 10rem; margin-bottom: $v3;}
+    > div input                                         {width: 10rem; margin-bottom: $v3;}
+    > input                                             {margin-left:10rem; width: 10rem; margin-bottom: $v3;}
 }
   
 main:not(.onePager) .opg > *                            {display: none;}
@@ -62,8 +91,16 @@ main:not(.onePager) .opg:after                          {font-size: 150%; line-h
 
 /* .opg class für onepager -> container */
 main.onePager {
-    .content .fitinview                                 {width: 100% !important; height: 100vH !important; position: relative; transition: all ease 0.3s; background-repeat: no-repeat; background-position: center center; background-size: cover; } 
-    .content > .objectfit > .container                  {height: 100%; align-items: center; display: flex;}
+    .content .fitinview:not(.frame-videocontainer)     {position: relative; transition: all ease 0.3s; overflow: hidden; 	background-repeat: no-repeat;	 background-position: center;	 background-size: cover; 	 width: 100vw;	 height: 100vh;	 display: flex; 	 justify-content: center; align-items: center;  }
+	.content .frame-videocontainer.fitinview            {position: relative; transition: all ease 0.3s; overflow: hidden; 	background-repeat: no-repeat;	 background-position: center;	 background-size: cover; 	 width: 100vw;	 height: 100vh; }
+    .content > .objectfit > .container                  {height: 100%;}
+	
+    .nextContent	                                        {bottom: 5%}
+	.nextContent a                                      {color: rgba(255,255,255,.5); font-size: 300%;}
+	.nextContent a:hover                                {color: rgba(255,255,255,1);}	
 }
+
+
+
 
 
