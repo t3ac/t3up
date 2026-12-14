@@ -20,8 +20,11 @@ body {
      .w-90    {width: 100% !important}
      .w-95    {width: 100% !important}
      .w-100   {width: 100% !important}
+	 
+	 .o-1     {opacity: 1 !important;}	
+	 .o-0     {opacity: 0 !important;}
      
-     @media screen and (min-width: 582px) {
+  @media screen and (min-width: 582px) {
      .w-5     {width: 25% !important}
      .w-10    {width: 25% !important}
      .w-15    {width: 25% !important}
@@ -42,10 +45,13 @@ body {
      .w-90    {width: 100% !important}
      .w-95    {width: 100% !important}
      .w-100   {width: 100% !important}
+	 
+	 .o-sm-1      {opacity: 1 !important;}	
+	 .o-sm-0      {opacity: 0 !important;}	
     }
     
      
-     @media screen and (min-width: 768px) { 
+   @media screen and (min-width: 768px) { 
      .w-5     {width: 5% !important}
      .w-10    {width: 10% !important}
      .w-15    {width: 15% !important}
@@ -66,6 +72,9 @@ body {
      .w-90    {width: 90% !important}
      .w-95    {width: 95% !important}
      .w-100   {width: 100% !important}
+	 
+	 .o-md-1      {opacity: 1 !important;}	
+	 .o-md-0      {opacity: 0 !important;}
     }
     
     .order-1 {order: 1  !important;}
@@ -182,13 +191,25 @@ body {
 	.z-38        {z-index: 38 !important;}
 	.z-39        {z-index: 39 !important;}
 	.z-40        {z-index: 40 !important;}	
+			
+
+	@media screen and (min-width: 992px){	
+		.o-lg-1      {opacity: 1 !important;}	
+		.o-lg-0      {opacity: 0 !important;}	
+	}		
 	
+	@media screen and (min-width: 1200px){
+		.o-xl-1      {opacity: 1 !important;}	
+		.o-xl-0      {opacity: 0 !important;}		
+	}	
 	
+	@media screen and (min-width: 1400px){
+		.o-xxl-1      {opacity: 1 !important;}	
+		.o-xxl-0      {opacity: 0 !important;}		
+	}	
+
 	
-	
-	
-	
-	
+		
     // ---------- Groessen-Definitionen ----------
     $sizes: (
       0: 0,
