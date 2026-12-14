@@ -10,11 +10,11 @@ header {                                        background-color: $headerBgColor
     a                                           {color: $headerLinkColor; transition: color ease 1s; text-decoration: none;}
     a:focus, a:hover                            {color: $headerLinkHoverColor;} 
    
-    .logo                                       {transition: all ease 0.3s; max-width: $headerLogoMaxWidth;}
-    .logo img                                   {max-width: $logoMaxWidth; height: auto; transition: all ease 0.3s;}
-    .mobillogo img                              {width: $headerMoilLogoWidth; height: auto; transition: all ease 0.3s;}
+    .logo                                       {transition: all ease 0.3s; max-width: $logoMaxWidth;}
+    .logo img                                   {max-width: $logoWidth; height: auto; transition: all ease 0.3s;}
+    .mobillogo img                              {width: $mobilLogoMaxWidth; height: auto; transition: all ease 0.3s;}
 
-	&.shrink .logo img                          {max-width: calc($logoMaxWidth * .5);}  
+	&.shrink .logo img                          {max-width: calc($logoWidth * .5);}  
 	
 	
     .top {                                      background-color: $headerTopBgColor; line-height: 1rem; width: 100%; transition: all ease 0.3s;
