@@ -48,8 +48,8 @@ editor:
             - text-left
             - text-center
             - text-right
-            - text-justify 
-        
+            - text-justify
+
         removePlugins:
             - image
 
