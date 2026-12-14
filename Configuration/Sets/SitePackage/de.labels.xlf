@@ -521,8 +521,14 @@
                 <source>Contentelement Template-Pfad</source>
             </trans-unit>            
             <trans-unit id="settings.t3upFiles.Html.fluidtemplates.layoutRootPaths">
-                <source>zusätzlicher Fluidtemplates-Pfad</source>
-            </trans-unit>                       
+                <source>Fluidtemplates Layout-Pfad</source>
+            </trans-unit>                
+            <trans-unit id="settings.t3upFiles.Html.fluidtemplates.partialRootPaths">
+                <source>Fluidtemplates Partial-Pfad</source>
+            </trans-unit>                
+            <trans-unit id="settings.t3upFiles.Html.fluidtemplates.templateRootPaths">
+                <source>Fluidtemplates Template-Pfad</source>
+            </trans-unit>            
             <trans-unit id="settings.t3upFiles.Html.Felogin">
                 <source>Felogin-Pfad</source>
             </trans-unit>    
@@ -731,7 +737,7 @@
             <trans-unit id="settings.t3upHeader.alttext">
                 <source>Logo alttext</source>
             </trans-unit>            
-            <trans-unit id="settings.t3upHeader.headerLogoMaxWidth">
+            <trans-unit id="settings.t3upHeader.logoWidth">
                 <source>Max. Breite der Logo-Ummantelung</source>
             </trans-unit>     
             <trans-unit id="settings.t3upHeader.logoMaxWidth">
@@ -749,7 +755,7 @@
             <trans-unit id="settings.t3upHeader.mobilLogoWidth">
                 <source>Breite des Mobillogos</source>
             </trans-unit>
-             <trans-unit id="settings.t3upHeader.headerLogoMobilMaxWidth">
+             <trans-unit id="settings.t3upHeader.mobilLogoMaxWidth">
                 <source>Max. Breite des Mobillogos</source>
             </trans-unit>           
             <trans-unit id="settings.t3upHeader.mobilLogoWrap">
