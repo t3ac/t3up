@@ -671,7 +671,7 @@ settings:
   t3upFiles.Html.fluidtemplates:     
     category: T3up-Files.Html
     type: string
-    default: ''     
+    default: ''    
   t3upFiles.Html.Felogin:     
     category: T3up-Files.Html
     type: string
@@ -902,7 +902,7 @@ settings:
     category: T3up-Header
     type: string
     default: 'Home'  
-  t3upHeader.headerLogoMaxWidth:
+  t3upHeader.logoWidth:
     category: T3up-Header
     type: string
     default: '15rem'
@@ -913,7 +913,7 @@ settings:
   t3upHeader.logoWrap:
     category: T3up-Header
     type: string
-    default: 'logo py-3 pe-3 order-1'
+    default: 'logo d-none d-md-block py-3 pe-3 order-1'
   t3upHeader.logoStickyWidth:
     category: T3up-Header
     type: string
@@ -926,14 +926,18 @@ settings:
     category: T3up-Header
     type: string
     default: '100%'   
-  t3upHeader.headerLogoMobilMaxWidth:
+  t3upHeader.mobilLogoMaxWidth:
     category: T3up-Header
     type: string
     default: '150px'       
   t3upHeader.mobilLogoInTop:
     category: T3up-Header
     type: bool
-    default: true            
+    default: true 
+  t3upHeader.mobilLogoWrap:
+    category: T3up-Header
+    type: string
+    default: 'mobillogo d-block d-md-none'  
   t3upHeader.dynheader:
     category: T3up-Header
     default: 'none'
@@ -1246,8 +1250,8 @@ settings:
   t3upSocialmedia.socialSymbolvPos:
     category: T3up-Socialmedia
     type: string
-    default: '20vh'   
- 
+    default: '20vh' 
+    
  # Totop --------------------------- 
   t3upTotop.totop:
     category: T3up-Totop
