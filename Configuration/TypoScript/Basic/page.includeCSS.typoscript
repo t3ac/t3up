@@ -70,14 +70,11 @@ plugin.tx_wsscss.variables{
     tableHeaderColor                = {$t3upColors.tableHeaderColor}   
     
     // Header Logo
-    headerLogoMaxWidth              = {$t3upHeader.headerLogoMaxWidth}   
-    logoMaxWidth                    = {$t3upHeader.logoMaxWidth}      
-       
-     // table          
     headerSymbolFontSize            = {$t3upHeader.symbolFontSize}  
-    headerLogoWidth                 = {$t3upHeader.logoWidth}   
-    headerMoilLogoWidth             = {$t3upHeader.mobilLogoWidth}     
-    headerLogoMobilMaxWidth         = {$t3upHeader.headerLogoMobilMaxWidth}      
+    logoMaxWidth                    = {$t3upHeader.logoMaxWidth}      
+    logoWidth                       = {$t3upHeader.logoWidth}   
+    mobilLogoWidth                  = {$t3upHeader.mobilLogoWidth}     
+    mobilLogoMaxWidth               = {$t3upHeader.mobilLogoMaxWidth}      
              
     // Heading Colors                 
     h1-color                        = {$t3upColors.h1-color}   
@@ -143,9 +140,8 @@ plugin.tx_wsscss.variables{
     socialSymbolFontSize            = {$t3upSocialmedia.socialSymbolFontSize}   
     socialSymbolBgColor             = {$t3upSocialmedia.socialSymbolBgColor}    
     socialSymbolBorderThickness     = {$t3upSocialmedia.socialSymbolBorderThickness}      
-    socialSymbolBorderThickness     = {$t3upSocialmedia.socialSymbolBorderThickness}          
-    socialSymbolvPos                = {$t3upSocialmedia.socialSymbolvPos}    
-     
+    socialSymbolvPos                = {$t3upSocialmedia.socialSymbolvPos}   
+    
     // Specials 
     pictureoverlay                  = {$t3upColors.pictureoverlay} 
     pictureoverlayTextColor         = {$t3upColors.pictureoverlayTextColor} 
