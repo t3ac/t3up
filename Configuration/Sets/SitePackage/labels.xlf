@@ -132,7 +132,6 @@
             </trans-unit>        
                         
             
-            
             <trans-unit id="settings.t3upComponents.home">
                 <source>ID of "home", means the startpage</source>
             </trans-unit>   
@@ -154,7 +153,11 @@
             <trans-unit id="settings.t3upComponents.favicon">
                 <source>Path of the favicon</source>
             </trans-unit>   
-                
+            <trans-unit id="settings.t3upComponents.videocontrolling">
+                <source>Video parameter</source>
+            </trans-unit>   
+
+
 
             <note>Config</note>    
              <trans-unit id="categories.T3up-Config">
@@ -529,15 +532,9 @@
             <trans-unit id="settings.t3upFiles.Html.contentElement.templateRootPaths">
                 <source>Contentelement Template-path</source>
             </trans-unit>            
-            <trans-unit id="settings.t3upFiles.Html.fluidtemplates.layoutRootPaths">
-                <source>Fluidtemplates Layout-path</source>
-            </trans-unit>                
-            <trans-unit id="settings.t3upFiles.Html.fluidtemplates.partialRootPaths">
-                <source>Fluidtemplates Partial-path</source>
-            </trans-unit>                
-            <trans-unit id="settings.t3upFiles.Html.fluidtemplates.templateRootPaths">
-                <source>Fluidtemplates Template-path</source>
-            </trans-unit>            
+            <trans-unit id="settings.t3upFiles.Html.fluidtemplates">
+                <source>extend Fluidtemplates-path</source>
+            </trans-unit>                          
             <trans-unit id="settings.t3upFiles.Html.Felogin">
                 <source>Felogin-path</source>
             </trans-unit>    
@@ -1018,7 +1015,9 @@
             <trans-unit id="settings.t3upSocialmedia.socialSymbolBorderThickness">
                 <source>Borderthickness</source>
             </trans-unit>    
-            
+            <trans-unit id="settings.t3upSocialmedia.socialSymbolvPos">
+                <source>V-Position</source>
+            </trans-unit>    
             
             <note>ToTop</note>        
              <trans-unit id="categories.T3up-Totop">
