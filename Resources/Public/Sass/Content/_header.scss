@@ -1,6 +1,6 @@
 @import '../_initalize.scss';
 
-header {                                        position: fixed; background-color: $headerBgColor; width: 100%; transition: all ease 0.3s;
+header {                                        background-color: $headerBgColor; width: 100%; transition: all ease 0.3s;
     *                                           {color: $headerTextColor;}
     &.dynamic                                   {position: sticky; top: 0; z-index: 1000; @include shadow; }
     &.nondynamic                                {position: relative;}
