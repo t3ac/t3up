@@ -11,6 +11,18 @@ ol.roman                                        {list-style-type:upper-roman;}
 ol.greek                                        {list-style-type:lower-greek;}
 ol.lower-alpha                                  {list-style-type:lower-alpha;}
 
+a.link-info,
+a.link-internal,
+a.link-internal-blank,
+a.link-external-blank,
+a.link-external,
+a.link-mail,
+a.link-web,
+a.link-fax,
+a.link-phone,
+a.link-mobil,
+a.link-download                                 {text-wrap-mode: nowrap; }
+
 a.link-internal::before                         {@include symbol; color: $linkColor; content:'arrow_forward'; text-indent: 0; display: inline-block; padding-right: $v1;}
 a.link-internal-blank::before,
 a.link-external-blank::before,
@@ -23,7 +35,6 @@ a.link-phone::before                            {@include symbol; color: $linkCo
 a.link-mobil::before                            {@include symbol; color: $linkColor; content:'iphone';                text-indent: 0; display: inline-block; padding-right: $v1;}
 a.link-folder::before                           {@include symbol; color: $linkColor; content:'folder';                text-indent: 0; display: inline-block; padding-right: $v1;}
 a.link-info::before                             {@include symbol; color: $linkColor; content:'highlight_text_cursor'; text-indent: 0; display: inline-block; padding-right: $v1;}
-
 
 ul.dash li:before                               {content: '–'; width: $v3;  margin-left: 0; display: inline-block; margin-right:  $v2; }
 
@@ -38,8 +49,11 @@ ul {
  a.link-fax::before,
  a.link-phone::before,
  a.link-mobil::before,
- a.link-download::before                        {margin-right:  $v2; padding: 0; }
+ a.link-download::before                        {margin-right:  $v2; padding: 0;}
 }
+
+
+
 
 ul.ohne                                         {padding-left: 0;}
 
