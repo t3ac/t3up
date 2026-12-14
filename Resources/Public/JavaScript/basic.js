@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', function () {
             event.preventDefault();
 
             const position = target.getBoundingClientRect().top
-                           + window.scrollY - 100;
+                           + window.scrollY;
 
             smoothScrollTo(position, 900);
             // Hash setzen, ohne einen zusätzlichen Sprung auszulösen
