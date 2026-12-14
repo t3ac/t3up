@@ -1,6 +1,7 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
       data-namespace-typo3-fluid="true">  
 
+
         <nav  {f:if(condition: '{settings.t3upNavigation.style} == 0', then: 'id="menu"')} class="subnavigation" aria-label="primary">
             <f:cObject typoscriptObjectPath="lib.navigation.leveltitle" />
             <ul class="submenu">
@@ -12,6 +13,7 @@
                 </f:for>                    
         </nav>
 
+    
     <f:section name="submenu">
         <ul class="subsubmenu" aria-hidden="true" aria-expanded="false">
             <f:for each="{submenu}" as="subItem">
@@ -22,4 +24,5 @@
             </f:for>
         </ul></li> 
     </f:section>
+    
 </html>
