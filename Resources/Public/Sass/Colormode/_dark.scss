@@ -68,6 +68,7 @@ html[color-mode=dark] {
 		
 		.tab-pane input,
 		.tab-pane .color-mode__btn.system span                       {background: #fff  !important;}
+		
 		.btn		                    {background: #222;}
 		
 	   }
@@ -101,12 +102,15 @@ html[color-mode=dark] {
 		   .h4, h4                             {color: $h4-color;}
 	        
 			main {
-	        	.bannerelement                  {color: #fff;}   			
+	        		.bannerelement                  {color: #fff;}   			
 		  		.breadcrumbrow .navbar-nav>li>a      {color: $linkColor;}		
 
 				.btn-light,
 				.page-link,
 				nav	 li                         {background: #181818 !important;}
+				
+				.subnavigation li a 	            {background: #000 !important; color: $linkColor; }
+				.subnavigation li.act a 	        {background: #222 !important; color: $linkColor; }
 				
 			    .f3-widget-paginator li.current    {background: none;}				 
 				 
