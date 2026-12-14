@@ -66,8 +66,8 @@
             <trans-unit id="totop">
                  <source>to top</source>
             </trans-unit>
-            <trans-unit id="here">
-                 <source>You are here</source>
+            <trans-unit id="nextcontent">
+                 <source>keyboard_arrow_down</source>
             </trans-unit>
         </body>
     </file>
