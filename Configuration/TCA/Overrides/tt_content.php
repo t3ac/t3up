@@ -316,7 +316,12 @@ $container = [
         ],
     ],
     'bgimage' => [
-        'displayCond' => 'FIELD:objectfit:>:0',
+        'displayCond' => [
+            'AND' => [
+                'FIELD:objectfit:>:0',
+                'FIELD:container:>:0',
+            ],
+        ],
         'label' => $ll . ':bgimage',
         'config' => [
             'type' => 'file',
@@ -325,7 +330,12 @@ $container = [
         ],
     ],    
     'bgvideo' => [
-        'displayCond' => 'FIELD:objectfit:>:0',
+        'displayCond' => [
+            'AND' => [
+                'FIELD:objectfit:>:0',
+                'FIELD:container:>:0',
+            ],
+        ],
         'label' => $ll . ':bgvideo',
         'config' => [
             'type' => 'file',
@@ -516,7 +526,7 @@ $GLOBALS['TCA']['tt_content']['palettes']['bg_video'] = [
     'tt_content','--palette--;' . $ll . ':individual_class;individual_fields','textmedia,1cols,2cols,3cols,4cols,buttons,accordion,tabs,videocontainer,news_newsliststicky,news_newsdetail,uploads,osm_pi1','after:frame_class');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
-    'tt_content','--palette--;' . $ll . ':image_class;bg_image','1cols','after:objectfit');
+    'tt_content','--palette--;' . $ll . ':image_class;bg_image','1cols,2cols,3cols,4cols','after:objectfit');
 
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
     'tt_content','--palette--;' . $ll . ':videoclass;bg_video','videocontainer','after:objectfit');
